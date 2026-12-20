@@ -1,2 +1,2 @@
-# Guess the Number
-A simple number guessing game made to learn Git and GitHub.
+# guessing-game
+this is a simple game . we have to guess the correct number
