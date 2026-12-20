@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1e1e2f;
+  color: white;
+  text-align: center;
+  margin-top: 60px;
+}
+input, button {
+  font-size: 18px;
+  padding: 8px 14px;
+  margin: 5px;
+}
+#message {
+  font-size: 22px;
+  margin-top: 20px;
+}
